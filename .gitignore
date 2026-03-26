@@ -1,0 +1,8 @@
+node_modules/
+deploy-logs/
+*.log
+.env
+.env.*
+dist/
+build/
+coverage/
